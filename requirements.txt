@@ -1,0 +1,8 @@
+# F.A.H.I.M.A AI Chat Bot dependencies
+# Add your AI/ML dependencies here
+# Example:
+# transformers>=4.30.0
+# torch>=2.0.0
+# pytest>=7.0.0
+
+# For basic Python script, minimal dependencies needed
